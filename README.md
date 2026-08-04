@@ -10,5 +10,5 @@ Minha principais Habilidades são: Dedicação em áreas nas quais é me propost
 <ul>
   <li>Sou Católico</li>
   <li>Consigo ler/entender falas em inglês com facilidade</li>
-  <li>Meu hoobies são: <strong>Tocar violão, Ler (Tecnologia, Romance, Religiosos,), Academia.</strong></li>
+  <li>Meu hoobies são: <strong>Tocar violão, Ler (Tecnologia, Romance, Religiosos), Academia.</strong></li>
 </ul>
