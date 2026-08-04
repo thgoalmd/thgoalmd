@@ -1,16 +1,14 @@
-## Hi there 👋
+## Olá a todos,
 
-<!--
-**thgoalmd/thgoalmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Thiago, hoje sou técnico de informática na área de infraestrutura no Brasil.
 
-Here are some ideas to get you started:
+Estou cursando informática para negócios na FATEC de São Jose do Rio Preto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Minha principais Habilidades são: Dedicação em áreas nas quais é me proposto fazer, atenção em atividades que exigem foco, resolução ágil com problemas envolvendo tecnologia.
+
+## Informações Diversas
+<ul>
+  <li>Sou Católico</li>
+  <li>Consigo ler/entender falas em inglês com facilidade</li>
+  <li>Meu hoobies são: <strong>Tocar violão, Ler (Tecnologia, Romance, Religiosos,), Academia.</strong></li>
+</ul>
